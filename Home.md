@@ -16,3 +16,4 @@ Ctrl+X Exit
 Ctrl+H Show help menu  
 Ctrl+T Toggle time format  
 Ctrl+G Set word goal  
+Ctrl+N Mark line as chapter title
