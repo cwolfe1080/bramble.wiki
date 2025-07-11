@@ -9,10 +9,10 @@ Bramble is a simple, lightweight word processor for writerdecks that is written 
 
 Bramble uses controls that are common in most word processors, with exceptions like ctrl + w to save.
 
-Ctrl+E Save as
-Ctrl+W Save
-Ctrl+O Open file
-Ctrl+X Exit
-Ctrl+H Show help menu
-Ctrl+T Toggle time format
-Ctrl+G Set word goal
+Ctrl+E Save as  
+Ctrl+W Save  
+Ctrl+O Open file  
+Ctrl+X Exit  
+Ctrl+H Show help menu  
+Ctrl+T Toggle time format  
+Ctrl+G Set word goal  
