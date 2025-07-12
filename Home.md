@@ -17,3 +17,4 @@ Ctrl+H Show help menu
 Ctrl+T Toggle time format  
 Ctrl+G Set word goal  
 Ctrl+N Mark line as chapter title
+Ctrl+I Open import/export menu
