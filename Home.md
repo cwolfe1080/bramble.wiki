@@ -4,7 +4,7 @@ Bramble is a simple, lightweight word processor for writerdecks that is written 
 
 
 ## Newest Update:
- - Metadata for saving word goal, time format, and chapter markers.
+ - Jump to line function
 ## Controls:
 
 Bramble uses controls that are common in most word processors, with exceptions like ctrl + w to save.
