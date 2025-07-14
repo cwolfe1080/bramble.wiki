@@ -15,6 +15,7 @@ Ctrl+H Show help menu
 Ctrl+T Toggle time format  
 Ctrl+G Set word goal  
 Ctrl+N Mark line as chapter title  
+Ctrl+L Open chapter outline menu  
 Ctrl+I Open import/export menu  
 Ctrl+K Jump to line  
 
@@ -44,3 +45,9 @@ To exit Bramble, click ctrl+x. If you've made changes to your current buffer sin
 If at any time, you need help while using Bramble, you can click ctrl+h. This will open a menu showing the keybindings and their corresponding actions. This will also give you a link to the Bramble GitHub page. To exit out of the help menu, press any key on your keyboard.
 ### Time format
 In the status bar at the bottom of your screen, the local time is displayed. To cycle between a 24-hour time format and a 12-hour time format, click ctrl+t. Please note that the time format is saved in the files metadata, meaning that when you load in a file that you've saved, the local time display on the status bar will automatically change to the time format that you had been using on that file.
+### Mark Chapter
+To mark a line as a chapter title, click ctrl+n. If the line is already a chapter title, it will unmark the line. Chapter titles are useful when you want to easily break up your story into parts, and they're perfect for chapters in novels. All lines that are marked chapters will show up in the chapter outline menu. In the outline menu, you can easily jump between your chapters. So when exactly should you use a chapter marker? If you're writing a novel, mark lines that say or are similar to 'Chapter 1', 'Chapter 1 - The Beginning', or just 'The Beginning'. Then, you can use the chapter outline menu to easily navigate between your chapters. Note that chapter markers are stored in the metadata, so once you save a buffer with chapter markers, you will be able to open up the file later and the chapter markers will still be in their same positions.
+### Chapter outline menu
+To easily jump between your chapter markers, or just to view the chapters themselves, click ctrl+l. To jump to a chapter marker, click the number that corresponds with the chapter that you'd like to move your cursor to. Pressing any other key will close the menu, and your cursor will return to its last position. If you haven't made any chapter markers, you will simply get a pop-up message saying that you haven't marked any chapters.
+### Import/Export Menu
+Clicking Ctrl+I will open the import/export menu. To Import a file, click ctrl+i and then 2. You will be prompted to type in the name of the file you'd like to import. To export a file, click ctrl+i and then press 1. The current buffer will then be exported.
