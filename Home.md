@@ -51,3 +51,13 @@ To mark a line as a chapter title, click ctrl+n. If the line is already a chapte
 To easily jump between your chapter markers, or just to view the chapters themselves, click ctrl+l. To jump to a chapter marker, click the number that corresponds with the chapter that you'd like to move your cursor to. Pressing any other key will close the menu, and your cursor will return to its last position. If you haven't made any chapter markers, you will simply get a pop-up message saying that you haven't marked any chapters.
 ### Import/Export Menu
 Clicking Ctrl+I will open the import/export menu. To Import a file, click ctrl+i and then 2. You will be prompted to type in the name of the file you'd like to import. To export a file, click ctrl+i and then press 1. The current buffer will then be exported.
+### Jump to line
+To jump to a line, press ctrl+k. This will open prompt asking which line you'd like to jump to. Enter a number and your cursor will move to the beginning of that line. If the number that you enter is 0 or smaller, the cursor will move to line 1. If the number you enter is larger than the number of lines in the buffer, the cursor will move as far down as it can go. If you leave the prompt blank, your cursor will return to its original position and you can continue writing where you left off.
+
+## Metadata Format
+Bramble uses metadata to save where your chapter markers are, what your word goal is, and which time format you were using.
+### Chapter markers
+Chapter markers are shown in the metadata next to a c. For example, if you have a marker at line 23, in the metadata there will be a ```c=23```. If you have multiple chapter markers, they will all be shown. For example, if you have a marker at line 23 and one at line 72:  
+```c=23  
+c=72```
+Please note that manipulating these chapter markers using other text editing tools may cause problems next time you load the document into Bramble.
