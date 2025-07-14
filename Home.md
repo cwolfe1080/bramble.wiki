@@ -58,6 +58,8 @@ To jump to a line, press ctrl+k. This will open prompt asking which line you'd l
 Bramble uses metadata to save where your chapter markers are, what your word goal is, and which time format you were using.
 ### Chapter markers
 Chapter markers are shown in the metadata next to a c. For example, if you have a marker at line 23, in the metadata there will be a ```c=23```. If you have multiple chapter markers, they will all be shown. For example, if you have a marker at line 23 and one at line 72:  
-```c=23  
-c=72```
+```
+c=23  
+c=72
+```
 Please note that manipulating these chapter markers using other text editing tools may cause problems next time you load the document into Bramble.
