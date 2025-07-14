@@ -5,9 +5,7 @@ Bramble is a simple, lightweight word processor for writerdecks that is written 
 
 ## Newest Update:
  - Jump to line function
-## Controls:
-
-Bramble uses controls that are common in most word processors, with exceptions like ctrl + w to save.
+## Keybindings:
 
 Ctrl+E Save as  
 Ctrl+W Save  
@@ -19,3 +17,6 @@ Ctrl+G Set word goal
 Ctrl+N Mark line as chapter title  
 Ctrl+I Open import/export menu  
 Ctrl+K Jump to line  
+
+## Install and Launch Bramble
+To start off, download the [latest release](https://github.com/cwolfe1080/bramble/releases/latest).
