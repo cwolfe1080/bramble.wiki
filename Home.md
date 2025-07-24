@@ -63,3 +63,7 @@ c=23
 c=72
 ```
 Please note that manipulating these chapter markers using other text editing tools may cause problems next time you load the document into Bramble.
+### Word goal
+Your word goal is saved through metadata next to a g. For example, if you have a word goal of 2000, in the metadata there will be a ```g=2000```. If there is no word goal set, the value will be 0.
+### Time format
+Your time format is saved through metadata next to a t. If you are using the 24-hour time format, ```t=True``` will be in the metadata. If you are using the 12-hour time format, ```t=False``` will be in the metadata.
