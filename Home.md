@@ -53,6 +53,8 @@ To easily jump between your chapter markers, or just to view the chapters themse
 Clicking Ctrl+I will open the import/export menu. To Import a file, click ctrl+i and then 2. You will be prompted to type in the name of the file you'd like to import. To export a file, click ctrl+i and then press 1. The current buffer will then be exported.
 ### Jump to line
 To jump to a line, press ctrl+k. This will open prompt asking which line you'd like to jump to. Enter a number and your cursor will move to the beginning of that line. If the number that you enter is 0 or smaller, the cursor will move to line 1. If the number you enter is larger than the number of lines in the buffer, the cursor will move as far down as it can go. If you leave the prompt blank, your cursor will return to its original position and you can continue writing where you left off.
+### Open file from terminal
+When starting Bramble, you can open a file straight from the terminal. To do so, run ```python bramble.py documentname```. Be sure that you don't put ```.txt``` on the end, since Bramble will automatically do this step for you.
 
 ## Metadata Format
 Bramble uses metadata to save where your chapter markers are, what your word goal is, and which time format you were using.
