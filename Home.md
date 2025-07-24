@@ -57,13 +57,13 @@ To jump to a line, press ctrl+k. This will open prompt asking which line you'd l
 ## Metadata Format
 Bramble uses metadata to save where your chapter markers are, what your word goal is, and which time format you were using.
 ### Chapter markers
-Chapter markers are shown in the metadata next to a c. For example, if you have a marker at line 23, in the metadata there will be a ```c=23```. If you have multiple chapter markers, they will all be shown. For example, if you have a marker at line 23 and one at line 72:  
+Chapter markers are shown in the metadata next to a c. For example, if you have a marker at line 23, in the metadata there will be a ```c:23```. If you have multiple chapter markers, they will all be shown. For example, if you have a marker at line 23 and one at line 72:  
 ```
-c=23  
-c=72
+c: 23  
+c: 72
 ```
 Please note that manipulating these chapter markers using other text editing tools may cause problems next time you load the document into Bramble.
 ### Word goal
-Your word goal is saved through metadata next to a g. For example, if you have a word goal of 2000, in the metadata there will be a ```g=2000```. If there is no word goal set, the value will be 0.
+Your word goal is saved through metadata next to a g. For example, if you have a word goal of 2000, in the metadata there will be a ```g: 2000```. If there is no word goal set, the value will be 0.
 ### Time format
-Your time format is saved through metadata next to a t. If you are using the 24-hour time format, ```t=True``` will be in the metadata. If you are using the 12-hour time format, ```t=False``` will be in the metadata.
+Your time format is saved through metadata next to a t. If you are using the 24-hour time format, ```t: True``` will be in the metadata. If you are using the 12-hour time format, ```t: False``` will be in the metadata.
