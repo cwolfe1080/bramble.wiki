@@ -4,7 +4,7 @@ Bramble is a simple, lightweight word processor for writerdecks that is written 
 
 
 ## Newest Update:
- - Jump to line function
+ - Open file from terminal
 ## Keybindings:
 
 Ctrl+E Save as  
