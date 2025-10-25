@@ -4,20 +4,20 @@ Bramble is a simple, lightweight word processor for writerdecks that is written 
 
 
 ## Newest Update:
- - Open file from terminal
+ - Windows port complete (there may be bugs)
 ## Keybindings:
 
 Ctrl+E Save as  
 Ctrl+W Save  
 Ctrl+O Open file  
 Ctrl+X Exit  
-Ctrl+H Show help menu  
-Ctrl+T Toggle time format  
+Ctrl+H Show help menu (Ctrl+Z for windows)  
+Ctrl+T Toggle time format (Ctrl+Q for windows)  
 Ctrl+G Set word goal  
 Ctrl+N Mark line as chapter title  
-Ctrl+L Open chapter outline menu  
+Ctrl+L Open chapter outline menu (Ctrl+R for windows)  
 Ctrl+I Open import/export menu  
-Ctrl+K Jump to line  
+Ctrl+K Jump to line (Ctrl+U for windows)  
 
 ## Install and Launch Bramble
 To start off, download the [latest release](https://github.com/cwolfe1080/bramble/releases/latest), tar.gz or zip, whichever works best for you.  
