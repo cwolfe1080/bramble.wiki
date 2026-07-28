@@ -4,7 +4,7 @@ Bramble is a simple, lightweight word processor for writerdecks that is written 
 
 
 ## Newest Update:
- - Windows port complete (there may be bugs)
+ - Fixed a bug in the textwrapping system.
 ## Keybindings:
 
 Ctrl+E Save as  
