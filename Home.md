@@ -54,7 +54,9 @@ Clicking Ctrl+I will open the import/export menu. To Import a file, click ctrl+i
 ### Jump to line
 To jump to a line, press ctrl+k. This will open prompt asking which line you'd like to jump to. Enter a number and your cursor will move to the beginning of that line. If the number that you enter is 0 or smaller, the cursor will move to line 1. If the number you enter is larger than the number of lines in the buffer, the cursor will move as far down as it can go. If you leave the prompt blank, your cursor will return to its original position and you can continue writing where you left off.
 ### Open file from terminal
-When starting Bramble, you can open a file straight from the terminal. To do so, run ```python bramble.py documentname```. Be sure that you don't put ```.txt``` on the end, since Bramble will automatically do this step for you.
+When starting Bramble, you can open a file straight from the terminal. To do so, run ```python bramble.py documentname```*. Be sure that you don't put ```.txt``` on the end, since Bramble will automatically do this step for you.
+
+*You may need to run command using ```python3``` instead of ```python```. For example, ```python3 bramble.py documentname```.
 
 ## Metadata Format
 Bramble uses metadata to save where your chapter markers are, what your word goal is, and which time format you were using.
