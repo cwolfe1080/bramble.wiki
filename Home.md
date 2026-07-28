@@ -23,7 +23,7 @@ Ctrl+K Jump to line (Ctrl+U for windows)
 To start off, download the [latest release](https://github.com/cwolfe1080/bramble/releases/latest), tar.gz or zip, whichever works best for you.  
 Once you have the file downloaded, navigate your downloads folder and unzip/unpack the files.  
 Find the ```bramble.py``` file and move it to whichever folder your heart desires (or don't move it at all).  
-When you're ready to launch Bramble, navigate to the folder that the ```bramble.py``` file is stored in, and run ```python bramble.py``` (some system may require you to run ```python3 bramble.py``` instead).  
+When you're ready to launch Bramble, navigate to the folder that the ```bramble.py``` file is stored in, and run ```python bramble.py``` (some systems may require you to run ```python3 bramble.py``` instead).  
 
 ## Filesaving features and behavior
 ### Filetype
